@@ -1,7 +1,7 @@
 {
   "channel": {
     "subscribers": 235,
-    "total_views": 249748,
+    "total_views": 249780,
     "video_count": 176
   },
   "videos": [
@@ -22,7 +22,7 @@
       "scheduled_for": "2026-08-18T18:00:00-03:00",
       "url": "https://youtube.com/shorts/MzYNPXbhEyQ",
       "thumbnail": "https://img.youtube.com/vi/MzYNPXbhEyQ/hqdefault.jpg",
-      "views": 8571,
+      "views": 8576,
       "likes": 159,
       "comments": 1,
       "subscribers_gained": 7
@@ -66,7 +66,7 @@
       "scheduled_for": "2026-05-22T18:00:00-03:00",
       "url": "https://youtube.com/shorts/WnxVv0kSFec",
       "thumbnail": "https://img.youtube.com/vi/WnxVv0kSFec/hqdefault.jpg",
-      "views": 4169,
+      "views": 4170,
       "likes": 28,
       "comments": 0,
       "subscribers_gained": 3
@@ -143,7 +143,7 @@
       "scheduled_for": "2026-05-26T12:30:00-03:00",
       "url": "https://youtube.com/shorts/hGfsX8Ee1lY",
       "thumbnail": "https://img.youtube.com/vi/hGfsX8Ee1lY/hqdefault.jpg",
-      "views": 1672,
+      "views": 1673,
       "likes": 17,
       "comments": 1,
       "subscribers_gained": 2
@@ -292,6 +292,17 @@
       "subscribers_gained": 1
     },
     {
+      "id": "XVaIM51X7jA",
+      "title": "Ela foi embora e não volta mais #AmorPerdido #FimDeUmCapitulo #Saudades",
+      "scheduled_for": "2026-06-30T12:30:00-03:00",
+      "url": "https://youtube.com/shorts/XVaIM51X7jA",
+      "thumbnail": "https://img.youtube.com/vi/XVaIM51X7jA/hqdefault.jpg",
+      "views": 1081,
+      "likes": 6,
+      "comments": 0,
+      "subscribers_gained": 1
+    },
+    {
       "id": "AQSv0Fk1LEk",
       "title": "Vibrações positivas com boa música #Musica #Vibes #MúsicaLivre",
       "scheduled_for": "2026-05-30T18:00:00-03:00",
@@ -407,7 +418,7 @@
       "scheduled_for": "2026-05-25T18:00:00-03:00",
       "url": "https://youtube.com/shorts/KtZU2lVnU5M",
       "thumbnail": "https://img.youtube.com/vi/KtZU2lVnU5M/hqdefault.jpg",
-      "views": 2787,
+      "views": 2789,
       "likes": 11,
       "comments": 0,
       "subscribers_gained": 1
@@ -567,17 +578,6 @@
       "subscribers_gained": 0
     },
     {
-      "id": "XVaIM51X7jA",
-      "title": "Ela foi embora e não volta mais #AmorPerdido #FimDeUmCapitulo #Saudades",
-      "scheduled_for": "2026-06-30T12:30:00-03:00",
-      "url": "https://youtube.com/shorts/XVaIM51X7jA",
-      "thumbnail": "https://img.youtube.com/vi/XVaIM51X7jA/hqdefault.jpg",
-      "views": 1073,
-      "likes": 5,
-      "comments": 0,
-      "subscribers_gained": 0
-    },
-    {
       "id": "XKVwwq8XAZE",
       "title": "Saudades e estampas de camisa #Nostalgia #Moda #Saudade",
       "scheduled_for": "2026-06-30T09:00:00-03:00",
@@ -671,7 +671,7 @@
       "scheduled_for": "2026-06-04T09:00:00-03:00",
       "url": "https://youtube.com/shorts/hgPpjgJrv6M",
       "thumbnail": "https://img.youtube.com/vi/hgPpjgJrv6M/hqdefault.jpg",
-      "views": 1877,
+      "views": 1880,
       "likes": 19,
       "comments": 1,
       "subscribers_gained": 0
@@ -1018,5 +1018,5 @@
       "subscribers_gained": 0
     }
   ],
-  "last_updated": "2026-11-25T01:22:41.072997-03:00"
+  "last_updated": "2026-12-03T13:43:23.678934-03:00"
 }
