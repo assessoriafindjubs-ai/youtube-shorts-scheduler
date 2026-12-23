@@ -1,8 +1,8 @@
 {
   "channel": {
-    "subscribers": 367,
+    "subscribers": 384,
     "total_views": 369627,
-    "video_count": 193
+    "video_count": 195
   },
   "videos": [
     {
@@ -22,7 +22,7 @@
       "scheduled_for": "2026-08-18T18:00:00-03:00",
       "url": "https://youtube.com/shorts/MzYNPXbhEyQ",
       "thumbnail": "https://img.youtube.com/vi/MzYNPXbhEyQ/hqdefault.jpg",
-      "views": 8598,
+      "views": 8599,
       "likes": 160,
       "comments": 1,
       "subscribers_gained": 7
@@ -1018,5 +1018,5 @@
       "subscribers_gained": 0
     }
   ],
-  "last_updated": "2026-12-22T17:37:23.611619-03:00"
+  "last_updated": "2026-12-22T21:51:40.046039-03:00"
 }
