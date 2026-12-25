@@ -1,8 +1,8 @@
 {
   "channel": {
-    "subscribers": 493,
-    "total_views": 490298,
-    "video_count": 201
+    "subscribers": 512,
+    "total_views": 522982,
+    "video_count": 202
   },
   "videos": [
     {
@@ -11,7 +11,7 @@
       "scheduled_for": "2026-08-29T18:00:00-03:00",
       "url": "https://youtube.com/shorts/dar9h_ZSAZY",
       "thumbnail": "https://img.youtube.com/vi/dar9h_ZSAZY/hqdefault.jpg",
-      "views": 6416,
+      "views": 6417,
       "likes": 185,
       "comments": 2,
       "subscribers_gained": 10
@@ -110,7 +110,7 @@
       "scheduled_for": "2026-06-07T12:30:00-03:00",
       "url": "https://youtube.com/shorts/Bg7Dr9xsyFY",
       "thumbnail": "https://img.youtube.com/vi/Bg7Dr9xsyFY/hqdefault.jpg",
-      "views": 1485,
+      "views": 1487,
       "likes": 21,
       "comments": 0,
       "subscribers_gained": 2
@@ -220,7 +220,7 @@
       "scheduled_for": "2026-05-13T09:00:00-03:00",
       "url": "https://youtube.com/shorts/ybai7rfb2vM",
       "thumbnail": "https://img.youtube.com/vi/ybai7rfb2vM/hqdefault.jpg",
-      "views": 1864,
+      "views": 1866,
       "likes": 18,
       "comments": 2,
       "subscribers_gained": 2
@@ -297,7 +297,7 @@
       "scheduled_for": "2026-06-30T12:30:00-03:00",
       "url": "https://youtube.com/shorts/XVaIM51X7jA",
       "thumbnail": "https://img.youtube.com/vi/XVaIM51X7jA/hqdefault.jpg",
-      "views": 1097,
+      "views": 1098,
       "likes": 6,
       "comments": 0,
       "subscribers_gained": 1
@@ -869,7 +869,7 @@
       "scheduled_for": "2026-05-17T09:00:00-03:00",
       "url": "https://youtube.com/shorts/Ky4SSbgqYKM",
       "thumbnail": "https://img.youtube.com/vi/Ky4SSbgqYKM/hqdefault.jpg",
-      "views": 895,
+      "views": 896,
       "likes": 9,
       "comments": 0,
       "subscribers_gained": 0
@@ -1012,11 +1012,11 @@
       "scheduled_for": "2026-05-19T18:00:00-03:00",
       "url": "https://youtube.com/shorts/4ehNw5DjyVk",
       "thumbnail": "https://img.youtube.com/vi/4ehNw5DjyVk/hqdefault.jpg",
-      "views": 31,
+      "views": 36,
       "likes": 0,
       "comments": 0,
       "subscribers_gained": 0
     }
   ],
-  "last_updated": "2026-12-24T21:26:10.943293-03:00"
+  "last_updated": "2026-12-25T03:37:44.470970-03:00"
 }
