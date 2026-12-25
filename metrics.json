@@ -1,8 +1,8 @@
 {
   "channel": {
-    "subscribers": 470,
+    "subscribers": 493,
     "total_views": 490298,
-    "video_count": 200
+    "video_count": 201
   },
   "videos": [
     {
@@ -187,7 +187,7 @@
       "scheduled_for": "2026-05-14T12:30:00-03:00",
       "url": "https://youtube.com/shorts/RSl_BfjsFIY",
       "thumbnail": "https://img.youtube.com/vi/RSl_BfjsFIY/hqdefault.jpg",
-      "views": 2234,
+      "views": 2233,
       "likes": 11,
       "comments": 0,
       "subscribers_gained": 2
@@ -297,7 +297,7 @@
       "scheduled_for": "2026-06-30T12:30:00-03:00",
       "url": "https://youtube.com/shorts/XVaIM51X7jA",
       "thumbnail": "https://img.youtube.com/vi/XVaIM51X7jA/hqdefault.jpg",
-      "views": 1096,
+      "views": 1097,
       "likes": 6,
       "comments": 0,
       "subscribers_gained": 1
@@ -396,7 +396,7 @@
       "scheduled_for": "2026-05-17T12:30:00-03:00",
       "url": "https://youtube.com/shorts/EuJV8TygXhg",
       "thumbnail": "https://img.youtube.com/vi/EuJV8TygXhg/hqdefault.jpg",
-      "views": 1865,
+      "views": 1864,
       "likes": 8,
       "comments": 0,
       "subscribers_gained": 1
@@ -880,7 +880,7 @@
       "scheduled_for": "2026-05-16T09:00:00-03:00",
       "url": "https://youtube.com/shorts/jybDHs2D2Es",
       "thumbnail": "https://img.youtube.com/vi/jybDHs2D2Es/hqdefault.jpg",
-      "views": 278,
+      "views": 277,
       "likes": 2,
       "comments": 0,
       "subscribers_gained": 0
@@ -913,7 +913,7 @@
       "scheduled_for": "2026-05-12T18:00:00-03:00",
       "url": "https://youtube.com/shorts/tvF9KmI5N6I",
       "thumbnail": "https://img.youtube.com/vi/tvF9KmI5N6I/hqdefault.jpg",
-      "views": 31,
+      "views": 30,
       "likes": 0,
       "comments": 0,
       "subscribers_gained": 0
@@ -924,7 +924,7 @@
       "scheduled_for": "2026-05-12T12:30:00-03:00",
       "url": "https://youtube.com/shorts/Axsdq0PUL4Y",
       "thumbnail": "https://img.youtube.com/vi/Axsdq0PUL4Y/hqdefault.jpg",
-      "views": 258,
+      "views": 257,
       "likes": 5,
       "comments": 0,
       "subscribers_gained": 0
@@ -1018,5 +1018,5 @@
       "subscribers_gained": 0
     }
   ],
-  "last_updated": "2026-12-24T17:09:29.067897-03:00"
+  "last_updated": "2026-12-24T21:26:10.943293-03:00"
 }
