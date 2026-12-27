@@ -1,6 +1,6 @@
 {
   "channel": {
-    "subscribers": 670,
+    "subscribers": 690,
     "total_views": 675269,
     "video_count": 210
   },
@@ -265,7 +265,7 @@
       "url": "https://youtube.com/shorts/ggCD1pLQhEw",
       "thumbnail": "https://img.youtube.com/vi/ggCD1pLQhEw/hqdefault.jpg",
       "views": 2411,
-      "likes": 22,
+      "likes": 23,
       "comments": 0,
       "subscribers_gained": 1
     },
@@ -694,7 +694,7 @@
       "url": "https://youtube.com/shorts/uIjj0eG0uk8",
       "thumbnail": "https://img.youtube.com/vi/uIjj0eG0uk8/hqdefault.jpg",
       "views": 961,
-      "likes": 6,
+      "likes": 7,
       "comments": 1,
       "subscribers_gained": 0
     },
@@ -1018,5 +1018,5 @@
       "subscribers_gained": 0
     }
   ],
-  "last_updated": "2026-12-27T03:09:48.005880-03:00"
+  "last_updated": "2026-12-27T10:44:31.401959-03:00"
 }
