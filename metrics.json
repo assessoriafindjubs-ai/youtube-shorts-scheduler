@@ -1,8 +1,8 @@
 {
   "channel": {
-    "subscribers": 749,
-    "total_views": 760956,
-    "video_count": 214
+    "subscribers": 770,
+    "total_views": 786417,
+    "video_count": 215
   },
   "videos": [
     {
@@ -22,7 +22,7 @@
       "scheduled_for": "2026-08-18T18:00:00-03:00",
       "url": "https://youtube.com/shorts/MzYNPXbhEyQ",
       "thumbnail": "https://img.youtube.com/vi/MzYNPXbhEyQ/hqdefault.jpg",
-      "views": 8626,
+      "views": 8627,
       "likes": 160,
       "comments": 1,
       "subscribers_gained": 7
@@ -88,7 +88,7 @@
       "scheduled_for": "2026-08-18T12:30:00-03:00",
       "url": "https://youtube.com/shorts/tXXMO9_yPWI",
       "thumbnail": "https://img.youtube.com/vi/tXXMO9_yPWI/hqdefault.jpg",
-      "views": 1441,
+      "views": 1443,
       "likes": 12,
       "comments": 0,
       "subscribers_gained": 2
@@ -110,7 +110,7 @@
       "scheduled_for": "2026-06-07T12:30:00-03:00",
       "url": "https://youtube.com/shorts/Bg7Dr9xsyFY",
       "thumbnail": "https://img.youtube.com/vi/Bg7Dr9xsyFY/hqdefault.jpg",
-      "views": 1491,
+      "views": 1493,
       "likes": 21,
       "comments": 0,
       "subscribers_gained": 2
@@ -121,7 +121,7 @@
       "scheduled_for": "2026-06-01T12:30:00-03:00",
       "url": "https://youtube.com/shorts/qz6Zq6NiOYI",
       "thumbnail": "https://img.youtube.com/vi/qz6Zq6NiOYI/hqdefault.jpg",
-      "views": 1040,
+      "views": 1041,
       "likes": 16,
       "comments": 0,
       "subscribers_gained": 2
@@ -506,7 +506,7 @@
       "scheduled_for": "2026-08-18T09:00:00-03:00",
       "url": "https://youtube.com/shorts/fV-SPM1JdIE",
       "thumbnail": "https://img.youtube.com/vi/fV-SPM1JdIE/hqdefault.jpg",
-      "views": 46,
+      "views": 49,
       "likes": 2,
       "comments": 0,
       "subscribers_gained": 0
@@ -517,7 +517,7 @@
       "scheduled_for": "2026-08-17T12:30:00-03:00",
       "url": "https://youtube.com/shorts/no7srIzvRr8",
       "thumbnail": "https://img.youtube.com/vi/no7srIzvRr8/hqdefault.jpg",
-      "views": 216,
+      "views": 217,
       "likes": 1,
       "comments": 0,
       "subscribers_gained": 0
@@ -528,7 +528,7 @@
       "scheduled_for": "2026-08-17T09:00:00-03:00",
       "url": "https://youtube.com/shorts/7hunwjCPKls",
       "thumbnail": "https://img.youtube.com/vi/7hunwjCPKls/hqdefault.jpg",
-      "views": 1843,
+      "views": 1844,
       "likes": 2,
       "comments": 0,
       "subscribers_gained": 0
@@ -671,7 +671,7 @@
       "scheduled_for": "2026-06-04T09:00:00-03:00",
       "url": "https://youtube.com/shorts/hgPpjgJrv6M",
       "thumbnail": "https://img.youtube.com/vi/hgPpjgJrv6M/hqdefault.jpg",
-      "views": 1910,
+      "views": 1913,
       "likes": 20,
       "comments": 1,
       "subscribers_gained": 0
@@ -1018,5 +1018,5 @@
       "subscribers_gained": 0
     }
   ],
-  "last_updated": "2026-12-28T07:08:19.560108-03:00"
+  "last_updated": "2026-12-28T17:57:23.835686-03:00"
 }
