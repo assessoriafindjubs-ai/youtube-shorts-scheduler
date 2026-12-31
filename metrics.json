@@ -1,6 +1,6 @@
 {
   "channel": {
-    "subscribers": 901,
+    "subscribers": 904,
     "total_views": 1006215,
     "video_count": 228
   },
@@ -11,7 +11,7 @@
       "scheduled_for": "2026-08-29T18:00:00-03:00",
       "url": "https://youtube.com/shorts/dar9h_ZSAZY",
       "thumbnail": "https://img.youtube.com/vi/dar9h_ZSAZY/hqdefault.jpg",
-      "views": 6428,
+      "views": 6429,
       "likes": 186,
       "comments": 2,
       "subscribers_gained": 10
@@ -231,7 +231,7 @@
       "scheduled_for": "2026-08-28T18:00:00-03:00",
       "url": "https://youtube.com/shorts/d_loiRMeH-0",
       "thumbnail": "https://img.youtube.com/vi/d_loiRMeH-0/hqdefault.jpg",
-      "views": 1079,
+      "views": 1080,
       "likes": 4,
       "comments": 0,
       "subscribers_gained": 1
@@ -242,7 +242,7 @@
       "scheduled_for": "2026-08-28T12:30:00-03:00",
       "url": "https://youtube.com/shorts/24IQfgkOMo4",
       "thumbnail": "https://img.youtube.com/vi/24IQfgkOMo4/hqdefault.jpg",
-      "views": 1331,
+      "views": 1333,
       "likes": 14,
       "comments": 0,
       "subscribers_gained": 1
@@ -1018,5 +1018,5 @@
       "subscribers_gained": 0
     }
   ],
-  "last_updated": "2026-12-31T13:35:15.614136-03:00"
+  "last_updated": "2026-12-31T19:23:14.722950-03:00"
 }
